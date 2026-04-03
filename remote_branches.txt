@@ -1,0 +1,3 @@
+  origin/HEAD -> origin/main
+  origin/feat-circulo-full-implementation-7444996219336132410
+  origin/main
